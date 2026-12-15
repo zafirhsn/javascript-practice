@@ -1,6 +1,8 @@
 # vue-stuff
 
 ## Project setup
+Needs Node 24 or later.
+
 ```
 npm install
 ```
