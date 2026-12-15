@@ -6,7 +6,7 @@
     </transition>
     <br>
     <br>
-    <b-button variant="success" @click="display = !display">Toggle Animation</b-button>
+    <BButton variant="success" @click="display = !display">Toggle Animation</BButton>
 
 
 
@@ -14,12 +14,12 @@
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import { BButton } from 'bootstrap-vue-next'
 
 export default {
   name: 'app',
   components: {
-    HelloWorld
+    BButton
   },
   data() {
     return {
@@ -48,7 +48,7 @@ export default {
     margin-right: 15px;
   }
 
-  .appear-enter {
+  .appear-enter-from {
     opacity: 0;
   }
 
@@ -56,7 +56,7 @@ export default {
     transition: opacity 1s;
   }
 
-  .appear-leave {
+  .appear-leave-from {
     opacity: 1;
   }
 
